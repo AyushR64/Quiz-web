@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Java OOPs Quiz Master</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="login-screen" class="container">
+        <h1>🔑 Welcome</h1>
+        <p>Enter your name to start the Java OOPs Quiz.</p>
+        <div class="input-group">
+            <input type="text" id="login-username" placeholder="Your Name...">
+        </div>
+        <button id="login-btn" class="main-btn">Login</button>
+    </div>
+
+    <div id="start-screen" class="container hide">
+        <h1 id="welcome-user">🚀 Ready?</h1>
+        <p>5 Questions | 15s per question | Java OOPs</p>
+        <button id="start-btn" class="main-btn">Start Quiz</button>
+    </div>
+
+    <div id="quiz-container" class="container hide">
+        <div class="progress-wrapper">
+            <div id="progress-bar"></div>
+        </div>
+
+        <div class="quiz-header">
+            <div class="timer">⏳ <span id="time">15</span>s</div>
+            <div class="score-status">Q: <span id="current-q">1</span>/5</div>
+        </div>
+
+        <div id="question-area">
+            <h2 id="question">Question Text</h2>
+            <div id="answer-buttons" class="btn-grid"></div>
+        </div>
+
+        <button id="next-btn" class="main-btn hide">Next Question →</button>
+    </div>
+
+    <div id="result-screen" class="container hide">
+        <h1>🎉 Finished!</h1>
+        <p class="final-score-text">Your Score: <span id="final-score">0</span></p>
+        
+        <div class="leaderboard">
+            <div class="leaderboard-header">
+                <h3>🏆 Top Scores</h3>
+                <button id="clear-btn" onclick="clearHistory()">Clear All</button>
+            </div>
+            <ul id="high-scores-list"></ul>
+        </div>
+        
+        <button onclick="location.reload()" class="main-btn">Play Again</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
